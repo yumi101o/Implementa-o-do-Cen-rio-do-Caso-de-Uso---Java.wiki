@@ -1,6 +1,6 @@
 # Implementação do Cenário "Assinar Plano de Refeições" (Java)
 
-Esta página mostra como o **Diagrama de Sequência** e o **Diagrama de Classes de Projeto** (página [Home](Home)) foram traduzidos para código Java. Código-fonte: pasta `src/` do repositório; instruções de execução: `README.md`.
+Esta página mostra como o **Diagrama de Sequência** e o **Diagrama de Classes de Projeto** foram traduzidos para código Java. Instruções de execução: `README.md`.
 
 ## 1. Arquitetura e correspondência com o projeto
 
